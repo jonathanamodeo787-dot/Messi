@@ -68,6 +68,16 @@ Este ejemplo ilustra decisiones de sintaxis ya tomadas; todavía no es ejecutabl
 - [Arquitectura general](architecture/overview.md)
 - [Ejemplos conceptuales](examples/README.md)
 - [Estado y criterios de madurez](specifications/status.md)
+- [Especificación del lenguaje 0.1 — borrador](specifications/language-v0.1.md)
+- [Gramática EBNF — borrador](specifications/grammar-draft.md)
+- [Semántica — borrador](specifications/semantics-draft.md)
+- [Formato de proyecto](specifications/project-format.md)
+- [Sistema de diagnósticos](specifications/diagnostics.md)
+- [Estrategia de pruebas](specifications/testing-strategy.md)
+- [Versionado y compatibilidad](specifications/versioning.md)
+- [Capacidades de plataforma](specifications/platform-capabilities.md)
+- [Guía para contribuir](CONTRIBUTING.md)
+- [Registro de cambios](CHANGELOG.md)
 
 ## Principios del proyecto
 
