@@ -36,11 +36,11 @@ Este ejemplo ilustra decisiones de sintaxis ya tomadas; todavía no es ejecutabl
 
 ## Decisiones centrales
 
-- Bloques con llaves `{ }`; páginas dentro de una `cancha`.
-- Componentes con `componente nombre { ... }`; propiedades con `propiedad: valor`.
-- Estilos agrupados en `camiseta { ... }`.
-- Variables con `dato nombre = valor`; reasignación directa.
-- Condiciones `si` / `sino`; ciclos `repetir`, `mientras` y `para ... en`.
+- Bloques con llaves; páginas dentro de una cancha.
+- Componentes con componente nombre; propiedades con propiedad: valor.
+- Estilos agrupados en camiseta.
+- Variables con dato nombre = valor; reasignación directa.
+- Condiciones si / sino; ciclos repetir, mientras y para ... en.
 - Sistema de tipos extensible y compilación propia.
 - Motor de ejecución propio, con optimizaciones por plataforma.
 - Servidor, datos, interfaz visual y herramientas integradas como objetivos del lenguaje.
@@ -49,6 +49,8 @@ Este ejemplo ilustra decisiones de sintaxis ya tomadas; todavía no es ejecutabl
 - Seguridad de dependencias desde el diseño.
 
 ## Documentación
+
+### Diseño y arquitectura
 
 - [Visión y principios](docs/01-vision/vision.md)
 - [Registro de decisiones 001–025](docs/01-vision/decisions.md)
@@ -66,16 +68,25 @@ Este ejemplo ilustra decisiones de sintaxis ya tomadas; todavía no es ejecutabl
 - [CLI](docs/12-tooling/cli.md) · [MESSI Studio](docs/12-tooling/studio.md)
 - [Hoja de ruta](docs/13-roadmap/roadmap.md)
 - [Arquitectura general](architecture/overview.md)
-- [Ejemplos conceptuales](examples/README.md)
+
+### Especificaciones técnicas
+
 - [Estado y criterios de madurez](specifications/status.md)
 - [Especificación del lenguaje 0.1 — borrador](specifications/language-v0.1.md)
-- [Gramática EBNF — borrador](specifications/grammar-draft.md)
+- [Reglas léxicas 0.1 — propuesta](specifications/lexical-rules-v0.1.md)
+- [Gramática 0.1 — propuesta EBNF](specifications/grammar-v0.1.md)
+- [Registro de propuestas técnicas](specifications/decisions-technical.md)
+- [Gramática inicial — borrador anterior](specifications/grammar-draft.md)
 - [Semántica — borrador](specifications/semantics-draft.md)
 - [Formato de proyecto](specifications/project-format.md)
 - [Sistema de diagnósticos](specifications/diagnostics.md)
 - [Estrategia de pruebas](specifications/testing-strategy.md)
 - [Versionado y compatibilidad](specifications/versioning.md)
 - [Capacidades de plataforma](specifications/platform-capabilities.md)
+
+### Comunidad
+
+- [Ejemplos conceptuales](examples/README.md)
 - [Guía para contribuir](CONTRIBUTING.md)
 - [Registro de cambios](CHANGELOG.md)
 
